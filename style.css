@@ -413,16 +413,6 @@ footer nav {
   margin: 30px 0 8px;
 }
 
-.draft {
-  margin: 0 0 26px;
-  padding: 12px 16px;
-  border: 1px solid #e7c77b;
-  border-radius: 8px;
-  background: #fbefd2;
-  color: #6b4a0b;
-  font-size: 15px;
-}
-
 @media (max-width: 600px) {
   .band nav {
     display: none;

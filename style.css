@@ -117,10 +117,8 @@ img {
   align-items: center;
 }
 
-@media (min-width: 900px) {
-  .hero__grid {
-    grid-template-columns: 0.9fr 1.1fr;
-  }
+.hero__grid > div:first-child {
+  max-width: 760px;
 }
 
 .hero h1 {
@@ -274,13 +272,7 @@ kbd {
 .shots {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 26px;
-}
-
-@media (min-width: 860px) {
-  .shots {
-    grid-template-columns: 1fr 1fr;
-  }
+  gap: 36px;
 }
 
 .shot {
@@ -307,16 +299,7 @@ kbd {
 .clips {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 26px;
-}
-
-@media (min-width: 860px) {
-  .clips {
-    grid-template-columns: 1fr 1fr;
-  }
-  .clip--wide {
-    grid-column: 1 / -1;
-  }
+  gap: 36px;
 }
 
 .clip {

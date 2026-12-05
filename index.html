@@ -7,7 +7,7 @@
   <meta name="description" content="Sabeeha puts a see-through mind map over everything on your screen. Capture, note, link and question what you read - and everything stays on your computer." />
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" href="favicon-32.png" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=3" />
 </head>
 <body>
   <header class="band">
@@ -35,13 +35,17 @@
           <div class="actions">
             <a class="button button--gold" href="#pricing">Buy Sabeeha</a>
             <a class="button button--line" href="mailto:mikaeel@sabeeha.ai?subject=Mac%20waitlist&amp;body=Please%20let%20me%20know%20when%20Sabeeha%20is%20on%20Mac.">On a Mac? Join the waitlist</a>
+            <p class="small">For Windows 10 and 11. $20 a year, or $60 for life.</p>
           </div>
-          <p class="small" style="margin-top: 16px">For Windows 10 and 11. $20 a year, or $60 for life.</p>
         </div>
-        <div class="hero__shot">
-          <img src="images/map-over-article.jpg" width="1280" height="682"
-               alt="A see-through mind map over an article: notes, a captured picture, terms and a question, joined by lines" />
-        </div>
+        <figure class="clip hero__clip">
+          <video autoplay muted loop playsinline preload="auto" width="1280" height="718"
+                 poster="videos/translucent-map.jpg"
+                 aria-label="A see-through mind map shown over a picture, then over a page of text">
+            <source src="videos/translucent-map.mp4" type="video/mp4" />
+          </video>
+          <figcaption>A map you can see through, over whatever you are reading. <kbd>Alt</kbd> + <kbd>A</kbd> shows and hides it.</figcaption>
+        </figure>
       </div>
     </div>
 
@@ -50,14 +54,6 @@
         <h2>See it at work</h2>
         <p class="lede">Short clips of Sabeeha in real use, playing on a loop.</p>
         <div class="clips">
-          <figure class="clip clip--wide">
-            <video autoplay muted loop playsinline preload="auto" width="1280" height="718"
-                   poster="videos/translucent-map.jpg"
-                   aria-label="A see-through mind map shown over a picture, then over a page of text">
-              <source src="videos/translucent-map.mp4" type="video/mp4" />
-            </video>
-            <figcaption>A map you can see through, over whatever you are reading. <kbd>Alt</kbd> + <kbd>A</kbd> shows and hides it.</figcaption>
-          </figure>
           <figure class="clip">
             <video autoplay muted loop playsinline preload="metadata" width="1280" height="718"
                    poster="videos/capture-screen.jpg"
@@ -235,7 +231,7 @@
   <script>
     // People who ask their computer for less motion get still clips with play buttons instead of loops.
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.querySelectorAll('.clip video').forEach(function (v) {
+      document.querySelectorAll('video').forEach(function (v) {
         v.removeAttribute('autoplay');
         v.pause();
         v.controls = true;

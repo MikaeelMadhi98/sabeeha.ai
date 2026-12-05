@@ -299,6 +299,83 @@ kbd {
   color: var(--quiet);
 }
 
+/* ---- Clips of the app at work ---- */
+.see-it {
+  padding-top: 56px;
+}
+
+.clips {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 26px;
+}
+
+@media (min-width: 860px) {
+  .clips {
+    grid-template-columns: 1fr 1fr;
+  }
+  .clip--wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.clip {
+  margin: 0;
+  min-width: 0;
+}
+
+.clip video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 718;
+  background: var(--green-deep);
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  box-shadow: 0 6px 22px rgba(60, 44, 20, 0.12);
+}
+
+.clip figcaption {
+  margin-top: 10px;
+  font-size: 15px;
+  color: var(--quiet);
+}
+
+/* ---- Mac notice, above the prices ---- */
+.mac-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
+  max-width: 820px;
+  margin: 0 0 24px;
+  padding: 18px 22px;
+  border: 1px solid var(--gold-deep);
+  border-radius: 14px;
+  background: #fbf3e1;
+}
+
+.mac-note p {
+  margin: 0;
+  flex: 1 1 360px;
+  color: var(--text);
+}
+
+.mac-note strong {
+  color: var(--ink);
+}
+
+.button--outline {
+  border-color: var(--green);
+  color: var(--green);
+  background: #fff;
+}
+
+.button--outline:hover {
+  background: var(--green);
+  color: var(--on-green);
+}
+
 /* ---- Prices ---- */
 .pricing {
   background: var(--ivory);

@@ -14,6 +14,7 @@
     <div class="wrap band__inner">
       <a class="brand" href="#top"><img src="images/logo-256.png" alt="" />Sabeeha</a>
       <nav aria-label="On this page">
+        <a href="#see-it">See it</a>
         <a href="#what">What it does</a>
         <a href="#pictures">Pictures</a>
         <a href="#pricing">Pricing</a>
@@ -33,6 +34,7 @@
           </p>
           <div class="actions">
             <a class="button button--gold" href="#pricing">Buy Sabeeha</a>
+            <a class="button button--line" href="mailto:mikaeel@sabeeha.ai?subject=Mac%20waitlist&amp;body=Please%20let%20me%20know%20when%20Sabeeha%20is%20on%20Mac.">On a Mac? Join the waitlist</a>
           </div>
           <p class="small" style="margin-top: 16px">For Windows 10 and 11. $20 a year, or $60 for life.</p>
         </div>
@@ -42,6 +44,55 @@
         </div>
       </div>
     </div>
+
+    <section id="see-it" class="see-it">
+      <div class="wrap">
+        <h2>See it at work</h2>
+        <p class="lede">Short clips of Sabeeha in real use, playing on a loop.</p>
+        <div class="clips">
+          <figure class="clip clip--wide">
+            <video autoplay muted loop playsinline preload="auto" width="1280" height="718"
+                   poster="videos/translucent-map.jpg"
+                   aria-label="A see-through mind map shown over a picture, then over a page of text">
+              <source src="videos/translucent-map.mp4" type="video/mp4" />
+            </video>
+            <figcaption>A map you can see through, over whatever you are reading. <kbd>Alt</kbd> + <kbd>A</kbd> shows and hides it.</figcaption>
+          </figure>
+          <figure class="clip">
+            <video autoplay muted loop playsinline preload="metadata" width="1280" height="718"
+                   poster="videos/capture-screen.jpg"
+                   aria-label="Parts of a page being captured onto the map as circles">
+              <source src="videos/capture-screen.mp4" type="video/mp4" />
+            </video>
+            <figcaption><kbd>Alt</kbd> + <kbd>C</kbd> captures part of the screen onto the map. The words in it are read on your own computer.</figcaption>
+          </figure>
+          <figure class="clip">
+            <video autoplay muted loop playsinline preload="metadata" width="1280" height="718"
+                   poster="videos/capture-term.jpg"
+                   aria-label="A term being saved to the map, given a meaning and rated">
+              <source src="videos/capture-term.mp4" type="video/mp4" />
+            </video>
+            <figcaption><kbd>Alt</kbd> + <kbd>Z</kbd> saves a term. Write its meaning in your own words and tick what you can do with it.</figcaption>
+          </figure>
+          <figure class="clip">
+            <video autoplay muted loop playsinline preload="metadata" width="1280" height="718"
+                   poster="videos/revise-terms.jpg"
+                   aria-label="The list of saved terms being searched and revised">
+              <source src="videos/revise-terms.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Every term you have saved in one list, to search and revise.</figcaption>
+          </figure>
+          <figure class="clip">
+            <video autoplay muted loop playsinline preload="metadata" width="1280" height="718"
+                   poster="videos/organise-maps.jpg"
+                   aria-label="Maps filed into projects and opened from the Sabeeha window">
+              <source src="videos/organise-maps.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Every map, filed into projects and opened in one click.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
 
     <div class="private">
       <div class="wrap private__inner">
@@ -129,6 +180,11 @@
       <div class="wrap">
         <h2>Pricing</h2>
         <p class="lede">A yearly or a lifetime licence. Every map you make stays yours.</p>
+        <div class="mac-note">
+          <p><strong>Sabeeha is for Windows 10 and 11 only.</strong> It does not run on a Mac yet, so please don't buy it
+            for one. Join the waitlist and you'll hear as soon as there is a Mac version.</p>
+          <a class="button button--outline" href="mailto:mikaeel@sabeeha.ai?subject=Mac%20waitlist&amp;body=Please%20let%20me%20know%20when%20Sabeeha%20is%20on%20Mac.">Join the Mac waitlist</a>
+        </div>
         <div class="plans">
           <div class="plan">
             <h3>Yearly</h3>
@@ -159,7 +215,6 @@
           Paste the key into Sabeeha's Settings. If Sabeeha is not for you, ask for your money back within 14 days - no
           questions asked (<a href="refund.html">refund policy</a>). If a licence ever ends, every map you made still
           opens; only making new ones waits. For Windows 10 and 11.
-          <a href="mailto:mikaeel@sabeeha.ai?subject=Mac%20waitlist&amp;body=Please%20let%20me%20know%20when%20Sabeeha%20is%20on%20Mac.">On a Mac? Join the waitlist.</a>
         </p>
       </div>
     </section>
@@ -177,5 +232,15 @@
       </nav>
     </div>
   </footer>
+  <script>
+    // People who ask their computer for less motion get still clips with play buttons instead of loops.
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.clip video').forEach(function (v) {
+        v.removeAttribute('autoplay');
+        v.pause();
+        v.controls = true;
+      });
+    }
+  </script>
 </body>
 </html>
